@@ -29,7 +29,7 @@ function App() {
       method: 'GET',
       dataResponse: 'json',
       params: {
-        key: 'A2gQgxxrU94wUIpgIn5Q6XwhGSs6sIjA',
+        key: 'QMuPrv0lxox2LEiGRdd1j5rgvXJC2NTO',
         location: userLocation,
       },
     }).then((response) => {
